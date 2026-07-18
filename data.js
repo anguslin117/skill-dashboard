@@ -10,7 +10,7 @@
 
 window.DASHBOARD_DATA = {
   profile: {
-    name: "AngusLin",
+    name: "MR. AngusLin",
     lang: "JavaScript",
   },
   sections: [
